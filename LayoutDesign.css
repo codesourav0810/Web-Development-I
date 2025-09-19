@@ -1,0 +1,91 @@
+*{
+    margin:0px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top:0px;
+    background-color: rgb(16, 121, 226);
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+.navbar *{
+    margin:10px;
+    display: inline-block;
+}
+.icon2{
+    width: 100px; height: 100px;
+}
+.Backcontainer{
+    display: flex;
+    justify-content: center;;
+    border: solid black 2px;
+    margin: auto;
+    padding: 40px;
+    width: 90vw; height: 90vh;
+    background-color: rgb(176, 209, 228);
+}
+
+.Backcontainer *{
+    margin: 10px;
+    border: 2px solid black;
+    width: 307px; height: 70vh;
+}
+.heading{
+    position: relative;
+    left:637px;
+    bottom: 100px;
+}
+.container_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image1{
+    width:307px; height: 70vh;
+}
+.container_2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image2{
+    width:307px; height: 70vh;
+}
+.container_3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image3{
+    width:307px; height: 70vh;
+}
+.icon{
+    position: fixed;
+    bottom: 10px;
+    right:10px;
+    display: flex;
+    justify-content: right;
+}
+.content{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 20px;
+    background-color: blueviolet;
+    position: relative;
+    left: 28vw;
+    top: 10px;
+    border: 2px solid black;
+    width: 40vw; height: 50vh;
+
+}
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    border: 2px solid black;
+}

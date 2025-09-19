@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box-Model</title>
+    <style>
+      header {
+        background-color: rgb(226, 43, 43);
+        font-family: monospace;
+        border: 2px solid rgb(42, 165, 44);
+        height: 20vw; /* this means the width will be 20% of the width of the viewport*/
+        width: 50vh; /* this means the width will be 20% of the height of the viewport*/
+        text-align: center;
+        padding: 30px; /*padding is the space between the content and the border */
+        margin: auto; /*center's our container */
+        box-sizing: border-box; /*box-sizing is used to include the padding and border in the element's total width and height */
+      }
+      body {
+        background-color: bisque;
+      }
+      body p:nth-of-type(1) { /*pragraph 1*/
+        text-decoration: underline;
+        text-decoration-thickness: 3px;
+        text-decoration-color: red;
+        text-align: center;;
+      }
+      body p:nth-of-type(2) { /*pragraph 2*/
+        width: 80vw; /*80% of the viewport width i.e., the screen's size */
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      }
+      .box { /*pragraph 1*/
+        background-color: lightgreen;
+        margin: 10px;
+        padding: 20px;
+        border: 3px solid brown;
+        text-align: right;
+        border-radius: 20px; /* this will make the corners of the box rounded */
+        box-shadow: 10px 10px 20px rgb(109, 148, 202); /* this will add a shadow to the box */
+        /* font-size:10vw; */
+      }
+      .box.box1 { /*pragraph 2*/
+        background-color: lightpink;
+        margin: 10px;
+        padding: 20px;
+        border: 2px solid blue;
+        text-align: center;
+      }
+      .container {
+        border: 2px solid red;
+        text-decoration: underline;
+        display: inline-block; /* this will make the paragraphs to be displayed in a single line */
+        box-shadow: 10px 10px 20px rgb(0, 0, 0);
+      }
+      .container > p:nth-of-type(1) {
+        text-shadow: 5px 5px 9px rgb(201, 177, 58); /* this will add a shadow to the text */
+      }
+            .container > p:nth-of-type(2) {
+        text-shadow: 5px 5px 9px rgb(16, 28, 5); /* this will add a shadow to the text */
+      }
+      .container > p { 
+        border: 2px solid black;
+        width: 50%;
+        padding: 10px;
+        margin: 10px;
+      }
+      body > div > .first /*OR p:nth-of-type(1)*/ {
+        background-color: rgb(185, 185, 202);
+      }
+      div > p:nth-of-type(2) {
+        background-color: blueviolet;
+      }
+      footer {
+        box-sizing: border-box;
+        border: 2px solid black;
+        margin: 30px;
+        text-align: center;
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>this is the header.</header>
+    <h1>Margin, Padding, Border, fonts,texts</h1>
+    <p class="box">
+     PARAGRAPH 1 Lorem ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitaeipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitaeipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitaeipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae
+    </p>
+    <br />
+    <p class="box box1">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitaeipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitaeipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitaeipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae!m ipsum dolor sit amet consectetur, adipisicing elit. A quas quaerat
+      accusamus numquam rerum quasi! Fugit maxime quia et illum magnam odit
+      vitae
+    </p>
+    <br />
+    <div class="container">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro ullam
+      nulla quibusdam esse voluptatibus nihil voluptas sed amet, corrupti a
+      adipisci optio mollitia hic enim fugit? Commodi officia accusamus harum.
+      <p class="first">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet
+        assumenda asperiores libero labore, odio, accusamus sit rerum
+        consectetur ipsum eum incidunt omnis. Et adipisci unde voluptatibus
+        veritatis nemo quas officia iusto ipsa cumque tempora. Sed tempora iste
+        accusantium illum ex consectetur corporis eligendi dolorem quisquam?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+        consequuntur quidem, maiores assumenda quae earum amet nulla voluptates
+        perspiciatis iure deserunt voluptatibus sunt inventore culpa?
+      </p>
+    </div>
+    <footer>this is the footer.</footer>
+  </body>
+</html>

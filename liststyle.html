@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>list Styling</title>
+    <style>
+        *{
+            background-color:black;
+        }
+        ul li{
+            color:white;
+           display:inline-block; /* this will make the list items to be displayed in a single line */
+            list-style:none; /* this will remove the default bullet points */ 
+            /* list-style:bengali; this will add a custom bullet point */
+            background-color:rgb(255, 4, 0);
+            list-style-position: inside; /* this will make the bullet point inside the list item */
+            padding: 10px;
+            margin: 5px; 
+            box-sizing:border-box; /* this will include the padding and border in the element's total width and height */
+            border: 2px solid white;;
+            border-radius: 10px
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>HOME</li>
+        <li>ABOUT</li>
+        <li>CONTACT</li>
+        <li>GALLERY</li>
+        <li>VIDEOS</li>
+        <li>QUIZ</li>
+    </ul>
+</body>
+</html>

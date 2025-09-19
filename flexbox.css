@@ -1,0 +1,43 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+
+.header{
+    display: flex;
+    justify-content: flex-start;
+    align-content: center;
+    column-gap: 50px;
+    align-items: center;
+     font-size: 15px 
+}
+.nav{
+    position: relative;
+    left: 200px;
+}
+.header *{
+
+}
+.logo{
+    display: flex;
+    justify-content: flex-start;
+    position: relative;
+    left: 6px;
+}
+.icon{
+    position:relative;
+    top:5px;
+    left: 4px;
+}
+.download{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 120px; height: 50px; 
+}
+.search{
+    position: relative;
+    left: 344px;
+}

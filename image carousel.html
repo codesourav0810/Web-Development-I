@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image carousel</title>
+    <style>
+      * {
+        background-color: black;
+        color: white;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      ol {
+        /* now to make the list items to be scrollable */
+        display: flex; /* this will make the list items to be displayed in a single line */
+        list-style: none; /* this will remove the default bullet points */
+        overflow-x: scroll;
+        overflow-y: hidden; /* this will hide the vertical scrollbar */
+        /*now to make a container*/
+        margin: 0px;
+        padding: 0px;
+        border: 3px solid white;
+        border-radius: 10px;
+        /* width:50%;
+        height:700px; */
+        width:80vh;
+        height: 50vw;
+      }
+      li {
+        padding: 10px;
+        margin: 20px;
+      }
+      label{
+        margin-top:20px;
+        text-align:center; 
+        display: block; /* this will make the label to be displayed in a single line */
+    }
+    </style>
+  </head>
+  <body>
+    <h1>Image Carousel</h1>
+    <ol style="font-size: 30px">
+      <li>
+        <img src="I1.jpg" alt="image 1" width="270" height="480" />
+        <label for="img">image 0</label>
+      </li>
+
+      <li>
+        <img src="I2.jpg" alt="image 2" width="270" height="480" />
+        <label for="img">image 1</label>
+      </li>
+
+      <li>
+        <img src="I3.jpg" alt="image 3" width="270" height="480" />
+        <label for="img">image 2</label>
+      </li>
+
+      <li>
+        <img src="I4.jpg" alt="image 3" width="270" height="480" />
+        <label for="img">image 3</label>
+      </li>
+
+      <li>
+        <img src="I5.jpg" alt="image 3" width="270" height="480" />
+        <label for="img">image 4</label>
+      </li>
+
+      <li>
+        <img src="I6.jpg" alt="image 3" width="270" height="480" />
+        <label for="img">image 5</label>
+      </li>
+    </ol>
+  </body>
+</html>

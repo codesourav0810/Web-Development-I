@@ -1,0 +1,85 @@
+
+      @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@1,97.7,200&display=swap");
+      .card {
+        display: inline-block;
+        border: px solid black;
+        width: 300px;
+        height: 650px;
+        margin: 100px;
+        padding: 20px;
+        background-color: rgb(228, 233, 241);
+        border-radius: 20px;
+        box-shadow: 1px 0px 5px rgb(129, 129, 129);
+      }
+      img {
+        position: relative;
+        left: -2px;
+        top: -5px;
+        border-radius: 10px;
+        box-shadow: 1px 0px 5px rgb(129, 129, 129);
+      }
+      .nature {
+        text-align: center;
+        position: relative;
+        left: 70px;
+        top: -10px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"); /* google font import */
+        font-family: "Montserrat", sans-serif;
+        color: rgb(157, 168, 168);
+        font-weight: 100;
+        font-size: 15px;
+        border: 1px solid rgb(157, 168, 168);
+        border-radius: 10px;
+        width: 70px;
+      }
+      .river {
+        text-align: center;
+        position: relative;
+        left: 81px;
+        bottom: 44px;
+        left: 160px;
+        top: -43px;
+        @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"); /* google font import */
+        font-family: "Montserrat", sans-serif;
+        color: rgb(157, 168, 168);
+        font-weight: 100;
+        font-size: 15px;
+        border: 1px solid rgb(157, 168, 168);
+        border-radius: 10px;
+        width: 70px;
+      }
+      h2 {
+        position: relative;
+        top: -52px;
+        @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+        font-family: "Roboto", sans-serif;
+        font-weight: 600;
+      }
+      div > p {
+        position: relative;
+        top: -67px;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        font-style: italic;
+        color: rgb(110, 114, 114);
+      }
+      .footer {
+        display: flex;
+        justify-content: center; /* centers horizontally */
+        position: relative;
+        top: -80px;
+
+      }
+      .footer > h3 {
+        color: rgb(25, 95, 247);
+        background-color: rgb(156, 182, 238);
+        text-align: center;
+        border: 1px;
+        border-radius: 17px;
+        width: 120px;
+        height: 40px;
+        font-family: "Roboto", sans-serif;
+        font-size: 15px;
+        line-height: 40px; /* vertically centers text */
+        margin: 0px;
+      }
